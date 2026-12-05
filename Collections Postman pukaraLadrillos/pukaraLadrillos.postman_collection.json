@@ -1,0 +1,560 @@
+{
+  "info": {
+    "_postman_id": "57d36f98-b0d9-47c9-a8f5-23594e7020b0",
+    "name": "pukaraLadrillos",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "58039185",
+    "_collection_link": "https://go.postman.co/collection/58039185-57d36f98-b0d9-47c9-a8f5-23594e7020b0?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "distrito",
+      "item": [
+        {
+          "name": "findAll",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_14sm}}-",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8999/pukaraLadrillos/api/distrito",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8999",
+              "path": [
+                "pukaraLadrillos",
+                "api",
+                "distrito"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "findAllCustom",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_14sm}}-",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8999/pukaraLadrillos/api/distrito/custom",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8999",
+              "path": [
+                "pukaraLadrillos",
+                "api",
+                "distrito",
+                "custom"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "findById",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_14sm}}-",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8999/pukaraLadrillos/api/distrito/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8999",
+              "path": [
+                "pukaraLadrillos",
+                "api",
+                "distrito",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "add",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_05cy}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"estado\": true,\r\n    \"nombre\": \"Sivia\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8999/pukaraLadrillos/api/distrito",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8999",
+              "path": [
+                "pukaraLadrillos",
+                "api",
+                "distrito"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_05cy}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"estado\": true,\r\n    \"nombre\": \"Ayacucho\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8999/pukaraLadrillos/api/distrito/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8999",
+              "path": [
+                "pukaraLadrillos",
+                "api",
+                "distrito",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_05cy}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8999/pukaraLadrillos/api/distrito/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8999",
+              "path": [
+                "pukaraLadrillos",
+                "api",
+                "distrito",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "enable",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_05cy}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PATCH",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8999/pukaraLadrillos/api/distrito/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8999",
+              "path": [
+                "pukaraLadrillos",
+                "api",
+                "distrito",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "productoladrillos",
+      "item": [
+        {
+          "name": "findAll",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_19ns}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8999/pukaraLadrillos/api/productoladrillo",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8999",
+              "path": [
+                "pukaraLadrillos",
+                "api",
+                "productoladrillo"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "findAllCustom",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_10la}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8999/pukaraLadrillos/api/distrito/custom",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8999",
+              "path": [
+                "pukaraLadrillos",
+                "api",
+                "distrito",
+                "custom"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "findById",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_14sm}}-",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8999/pukaraLadrillos/api/distrito/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8999",
+              "path": [
+                "pukaraLadrillos",
+                "api",
+                "distrito",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "add",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_05cy}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"estado\": true,\r\n    \"nombre\": \"Sivia\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8999/pukaraLadrillos/api/distrito",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8999",
+              "path": [
+                "pukaraLadrillos",
+                "api",
+                "distrito"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_05cy}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"estado\": true,\r\n    \"nombre\": \"Ayacucho\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8999/pukaraLadrillos/api/distrito/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8999",
+              "path": [
+                "pukaraLadrillos",
+                "api",
+                "distrito",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "delete",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_05cy}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8999/pukaraLadrillos/api/distrito/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8999",
+              "path": [
+                "pukaraLadrillos",
+                "api",
+                "distrito",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "enable",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{json_web_token_05cy}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PATCH",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8999/pukaraLadrillos/api/distrito/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8999",
+              "path": [
+                "pukaraLadrillos",
+                "api",
+                "distrito",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "login",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"usuario\": \"kenjo\",\r\n    \"clave\": \"123\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8999/pukaraLadrillos/api/auth/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8999",
+          "path": [
+            "pukaraLadrillos",
+            "api",
+            "auth",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "json_web_token_14sm",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_05cy",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_19ns",
+      "secret": true
+    },
+    {
+      "key": "json_web_token_10la",
+      "secret": true
+    }
+  ]
+}
